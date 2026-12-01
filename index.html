@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практическая работа №3</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Практическая работа №3</h1>
+
+    <section id="task1">
+        <h2>1. Переключатель темы</h2>
+        <button id="themeBtn">Сменить тему</button>
+    </section>
+
+    <section>
+        <h2>2. Счётчик символов</h2>
+        <input id="textInput" type="text" maxlength="150"
+               placeholder="Введите текст">
+        <p id="counter">Введено: 0 / 100</p>
+    </section>
+
+    <section>
+        <h2>3. Список дел</h2>
+        <input id="todoInput" type="text" placeholder="Введите дело">
+        <button id="addBtn">Добавить</button>
+        <ul id="todoList"></ul>
+    </section>
+
+    <section>
+        <h2>4. Поиск фруктов</h2>
+        <input id="searchInput" type="text" placeholder="Найти фрукт">
+
+        <div class="fruits">
+            <div class="card">Яблоко</div>
+            <div class="card">Банан</div>
+            <div class="card">Апельсин</div>
+            <div class="card">Груша</div>
+            <div class="card">Киви</div>
+            <div class="card">Виноград</div>
+        </div>
+    </section>
+
+    <section>
+        <h2>5. Галерея</h2>
+
+        <div class="gallery">
+            <img class="thumbnail" src="photo1.jpg" alt="Фото 1">
+            <img class="thumbnail" src="photo2.jpg" alt="Фото 2">
+            <img class="thumbnail" src="photo3.jpg" alt="Фото 3">
+        </div>
+
+        <div class="preview">
+            <img id="bigImage" src="photo1.jpg" alt="Большое фото">
+        </div>
+    </section>
+
+
+    <section>
+        <h2>6. Форма с проверкой</h2>
+
+        <form id="myForm">
+            <div>
+                <input id="nameInput" type="text" placeholder="Имя">
+                <p id="nameError" class="error"></p>
+            </div>
+
+            <div>
+                <input id="emailInput" type="text" placeholder="Email">
+                <p id="emailError" class="error"></p>
+            </div>
+
+            <button type="submit">Отправить</button>
+            <p id="success"></p>
+        </form>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
